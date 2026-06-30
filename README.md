@@ -84,7 +84,7 @@ The project answers 13 business questions, organized in increasing complexity:
 ![RFM Segmentation](images/RFM_segmentation.jpeg)
 
 **Cohort Retention**
-![Cohort Retention](images/Cohort_retention.jpeg)
+https://i.ibb.co/pB5sbQGM/Cohort-retention.jpg
 
 ## Notes on Data Cleaning
 
