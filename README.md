@@ -15,7 +15,7 @@ The dataset contains real, anonymized order data from Olist, a Brazilian e-comme
 
 ## Entity-Relationship Diagram
 
-![ER Diagram](images/ER%20DIAGRAM.png)
+olist-ecommerce-sql-analysis/images/ER DIAGRAM.png
 
 ## Project Structure
 
@@ -78,13 +78,13 @@ The project answers 13 business questions, organized in increasing complexity:
 ## Sample Visuals
 
 **Top categories by revenue**
-![Top sales by month](images/Top_sales_by_moonth.jpeg)
+olist-ecommerce-sql-analysis/images/Top_sales_by_moonth.jpeg
 
 **RFM Segmentation**
-![RFM Segmentation](images/RFM_segmentation.jpeg)
+olist-ecommerce-sql-analysis/images/RFM_segmentation.jpeg
 
 **Cohort Retention**
-https://i.ibb.co/pB5sbQGM/Cohort-retention.jpg
+olist-ecommerce-sql-analysis/images/Cohort_retention.jpeg
 
 ## Notes on Data Cleaning
 
