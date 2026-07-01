@@ -69,13 +69,12 @@ The project answers 13 business questions, organized in increasing complexity:
 
 ## Key Findings
 
-- **Revenue trend**: Monthly revenue shows clear growth from late 2016 through 2018, with [your specific observation — e.g. "a peak around November 2017, possibly tied to Black Friday seasonality"].
+- **Revenue trend**: Monthly revenue grew substantially over the dataset's timespan, with November 2017 standing out as the strongest month (~$988K), consistent with Black Friday seasonality. Revenue remained strong through mid-2018 before the dataset's coverage ends.
 - **Payment behavior**: Credit card is the dominant payment method by both order volume and revenue, followed by boleto (a common Brazilian bank-slip payment method).
-- **Delivery performance**: [your % late figure] of delivered orders arrived after their estimated delivery date, concentrated in [any month/pattern you noticed].
-- **Customer loyalty**: The large majority of customers are one-time buyers — repeat customers make up a small share of the customer base but contribute a disproportionate share of revenue, which is typical for marketplace platforms.
+- **Delivery performance**: Excluding the dataset's earliest months (which had negligible order volume), late delivery rates generally ranged between 3-8% month to month in 2017, with no single month standing out as a major outlier — suggesting delivery delays were a consistent, moderate operational issue rather than a one-time event.
+- **Customer loyalty**:Repeat customers make up only ~3% of Olist's customer base (2,801 of 93,357 total), generating roughly 5.6% of total revenue. The overwhelming majority of revenue comes from one-time buyers — a structural feature of marketplace platforms like Olist, where customers often shop across many different sellers rather than building loyalty to the platform itself.
 - **RFM segmentation**: Segmenting customers by recency, frequency, and monetary value surfaces a small "Champions" segment along with a much larger "At Risk" / "Lost" group — useful for prioritizing retention efforts.
 
-*(Replace the bracketed notes above with your actual numbers once you pull them from your query results — this is the part that makes the analysis feel real rather than templated.)*
 
 ## Sample Visuals
 
