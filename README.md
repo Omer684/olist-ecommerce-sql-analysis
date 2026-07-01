@@ -95,4 +95,4 @@ The project answers 13 business questions, organized in increasing complexity:
 
 ## Author
 
-[Your name] — built as part of self-directed SQL practice for data analyst roles.]=
+MUHAMMAD OMER — built as part of self-directed SQL practice for data analyst roles.]=
